@@ -1,0 +1,1 @@
+export default function Contact(){return(<section id='contact' className='card contact'><h2>Contact Me</h2><ul><li>Email: ramakrishnay@gmail.com</li><li>LinkedIn: linkedin.com/in/ramakrishna</li><li>GitHub: github.com/ramakrishna</li></ul></section>)}

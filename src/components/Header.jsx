@@ -1,0 +1,1 @@
+export default function Header(){return(<div className='profile-header'><img src='"https://dummyimage.com/300x300/1f5db5/ffffff&text=R"' alt='Y. Ramakrishna' className='profile-img'/><div className='profile-info'><h1>Y. Ramakrishna</h1><h3>B.Tech CSE Student | Web Development Learner</h3><p>Passionate about building modern web applications.</p></div></div>)}
